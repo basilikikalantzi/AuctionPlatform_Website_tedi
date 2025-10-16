@@ -1,0 +1,16 @@
+{
+  "properties": [
+    
+    {
+      "name": "app.upload.dir",
+      "type": "java.lang.String",
+      "description": "Base folder to store uploaded images.",
+      "defaultValue": "uploads"
+    },
+    {
+      "name": "app.jwt.secret",
+      "type": "java.lang.String",
+      "description": "Secret key for JWT signing (HS256)."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Configuration for Spring Boot application
+spring:
+  # Jackson settings for JSON serialization/deserialization
+  jackson:
+    # Do not write dates as timestamps in JSON output
+    serialization:
+      write-dates-as-timestamps: false
+    # Prevent automatic adjustment of dates to context time zone during deserialization
+    deserialization:
+      adjust-dates-to-context-time-zone: false
+  # JPA and Hibernate settings
+  jpa:
+    properties:
+      hibernate:
+        # Set JDBC time zone to UTC for consistent date/time handling
+        jdbc:
+          '[time_zone]': UTC

@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-EauctionApplication<eauction>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "gr.auction.eauction.EauctionApplication",
+            "projectName": "eauction",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

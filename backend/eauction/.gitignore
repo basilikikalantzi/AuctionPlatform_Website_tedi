@@ -1,0 +1,47 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Java / Maven / Gradle
+target/
+build/
+**/target/
+**/build/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Node / Frontend
+**/node_modules/
+**/.vite/
+**/.vite-temp/
+**/dist/
+
+# Python
+.venv/
+**/__pycache__/
+.ipynb_checkpoints/
+
+# Env files (keep only the example)
+.env
+.env.*
+!.env.example
+
+# Logs & runtime storage
+*.log
+logs/
+**/uploads/
+**/storage/
+**/tmp/
+
+# SSL / Certificates / Keystores
+certs/
+**/certs/
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
